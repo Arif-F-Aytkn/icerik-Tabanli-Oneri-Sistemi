@@ -4,7 +4,8 @@
 Bu projenin amacı, Netflix platformundaki film ve dizilere ait verileri temizlemek, işlemek ve Keşifsel Veri Analizi (EDA) yöntemleriyle platformun içerik stratejisini, yıllık büyüme trendlerini ve kategori/ülke dağılımlarını ortaya koymaktır.
 
 ##  Veri Seti
-Projede kullanılan `netflix_titles.csv` veri seti **8.807 satır** ve **12 sütun** içermektedir. Veri setinde yer alan temel değişkenler şunlardır:
+* **Veri Seti:** [Netflix Movies and TV Shows / Kaggle)](https://www.kaggle.com/datasets/shivamb/netflix-shows)
+* Projede kullanılan `netflix_titles.csv` veri seti **8.807 satır** ve **12 sütun** içermektedir. Veri setinde yer alan temel değişkenler şunlardır:
 * `show_id`, `type` (Movie / TV Show), `title`, `director`, `cast`
 * `country`, `date_added`, `release_year`, `rating`, `duration`, `listed_in`, `description`
 
